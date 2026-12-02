@@ -1,0 +1,60 @@
+{
+  "api": [
+    {
+      "batches": 27,
+      "dataset": "pm-open-plus-30",
+      "end_utc": "2026-12-02T15:00:00Z",
+      "pages": 27,
+      "rejected_symbols": [],
+      "split_batches": 0,
+      "start_utc": "2026-12-02T09:00:00Z",
+      "symbols_requested": 5357,
+      "symbols_with_bars": 4966,
+      "timeframe": "5Min",
+      "total_bars": 61183
+    }
+  ],
+  "cutoff": "10:00",
+  "day": "2026-12-02",
+  "details": {
+    "bar_policy": "5-minute SIP bars with bar_start + 5m <= cutoff",
+    "bar_request_end_utc": "2026-12-02T15:00:00+00:00",
+    "computed_at_utc": "2026-12-02T15:16:40.438032+00:00",
+    "cutoff_et": "2026-12-02T10:00:00-05:00",
+    "decision": "open+30",
+    "eligible_ranked": 3040,
+    "feature_rows_primary_active": 3040,
+    "fetch_seconds": 9.7,
+    "latency_minutes_after_cutoff": 16.7,
+    "liquid_rule": "primary stock, dormancy_median_daily_dollar_volume_20 >= 1000000, has a price before cutoff",
+    "list_sha256": {
+      "control:gap_top": "c1e19615ad6fde810220712ab7d418d38d4faac3ed0f54389289ef0ed81249d7",
+      "control:random_liquid": "d852a072e1db76b173a1eca8acdd59a42e2a52cf71d16cb737b21b1acd8d005d",
+      "control:rel_vol_top": "ee61a1d72de757c378c5ea8541bb42c142fc5292f1d21b66e4fa90a74f10a30f",
+      "engine:v2_absolute_activity_baseline": "059d23a16860b23f82870b10755d370e6dd272df0d96fb44ff97d8c2420bd3f9",
+      "engine:v2_activation": "30683a068b3b5bc1d8e424aaa5c2af1aed8a052803b63fb7ecdcc72c16b995eb",
+      "engine:v2_momentum_quality": "feeb48e9347496256bc17ea54c513ea1db98a049296429658639c81f2650bed6",
+      "engine:v2_opening_confirmation": "e23932fcca4fd3e6ff4177f6f16e63b2ee9eaaebcdc1f4d85ae7623142f7a8ab"
+    },
+    "random_liquid_pool": 3433,
+    "random_n": 20,
+    "random_seed": 1736967197,
+    "top_n": 20,
+    "universe_symbols": 5357
+  },
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "finished_utc": "2026-12-02T15:16:40.444449+00:00",
+  "flags": [
+    "WAITED_12S_FOR_SIP_DELAY"
+  ],
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "job": "rank",
+  "limit": null,
+  "mode": "live",
+  "orders_supported": false,
+  "research_only": true,
+  "run_id": "46912303628-1-151547",
+  "started_utc": "2026-12-02T15:15:47.054414+00:00",
+  "status": "ok"
+}
