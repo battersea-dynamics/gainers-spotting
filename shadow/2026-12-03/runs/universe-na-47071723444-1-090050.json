@@ -1,0 +1,70 @@
+{
+  "api": [
+    {
+      "batches": 27,
+      "dataset": "daily",
+      "end_utc": "2026-12-03T05:00:00Z",
+      "pages": 27,
+      "rejected_symbols": [],
+      "split_batches": 0,
+      "start_utc": "2026-10-04T04:00:00Z",
+      "symbols_requested": 5361,
+      "symbols_with_bars": 5356,
+      "timeframe": "1Day",
+      "total_bars": 224100
+    },
+    {
+      "batches": 27,
+      "dataset": "after-hours",
+      "end_utc": "2026-12-03T01:00:00Z",
+      "pages": 27,
+      "rejected_symbols": [],
+      "split_batches": 0,
+      "start_utc": "2026-12-02T21:00:00Z",
+      "symbols_requested": 5361,
+      "symbols_with_bars": 4811,
+      "timeframe": "5Min",
+      "total_bars": 26085
+    }
+  ],
+  "cutoff": null,
+  "day": "2026-12-03",
+  "details": {
+    "asset_count": 13213,
+    "instrument_type_counts": {
+      "adr_ads": 281,
+      "common_shares": 250,
+      "common_stock": 3943,
+      "debt": 153,
+      "ordinary_shares": 887,
+      "pooled_product": 6137,
+      "preferred": 448,
+      "right": 119,
+      "unit": 289,
+      "unknown": 305,
+      "warrant": 401
+    },
+    "master_record_count": 13317,
+    "master_source_sha256": "8f5eb2299c79455c91594dc2001eb219e5531d6effb0aa13ddc6e6112ace0dda",
+    "possible_spac_common": 219,
+    "previous_session_calendar": "2026-12-02",
+    "previous_session_match": true,
+    "previous_session_observed": "2026-12-02",
+    "primary_stock_symbols": 5361,
+    "survivorship_note": null,
+    "universe_content_sha256": "db3c465b11d3c821ff7ace447c928707ba3404a377ca306eecd4765a80a21db3"
+  },
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "finished_utc": "2026-12-03T09:01:39.598243+00:00",
+  "flags": [],
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "job": "universe",
+  "limit": null,
+  "mode": "live",
+  "orders_supported": false,
+  "research_only": true,
+  "run_id": "47071723444-1-090050",
+  "started_utc": "2026-12-03T09:00:50.575190+00:00",
+  "status": "ok"
+}
