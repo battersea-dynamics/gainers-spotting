@@ -1,0 +1,59 @@
+{
+  "api": [
+    {
+      "batches": 27,
+      "dataset": "pm-snap-0915",
+      "end_utc": "2026-12-08T14:15:00Z",
+      "pages": 27,
+      "rejected_symbols": [],
+      "split_batches": 0,
+      "start_utc": "2026-12-08T09:00:00Z",
+      "symbols_requested": 5357,
+      "symbols_with_bars": 2674,
+      "timeframe": "5Min",
+      "total_bars": 27987
+    }
+  ],
+  "cutoff": "09:15",
+  "day": "2026-12-08",
+  "details": {
+    "bar_policy": "5-minute SIP bars with bar_start + 5m <= cutoff",
+    "bar_request_end_utc": "2026-12-08T14:15:00+00:00",
+    "computed_at_utc": "2026-12-08T14:31:29.155457+00:00",
+    "cutoff_et": "2026-12-08T09:15:00-05:00",
+    "decision": "snap-0915",
+    "eligible_ranked": 2638,
+    "feature_rows_primary_active": 2638,
+    "fetch_seconds": 9.4,
+    "latency_minutes_after_cutoff": 16.5,
+    "liquid_rule": "primary stock, dormancy_median_daily_dollar_volume_20 >= 1000000, has a price before cutoff",
+    "list_sha256": {
+      "control:gap_top": "ac2c6f6728254b18dcb92e50460b84cb0c267da1412195c1bf4434f7af392587",
+      "control:random_liquid": "5f6b5f973c9d7570fbc559b5ba679f77c0b988dad07f24437bf53dd1c96b15d4",
+      "control:rel_vol_top": "9f2a021fbdaa5b0aed26ef039d3877e99abe1cd04daa877e7480eee21e40a1c7",
+      "engine:v2_absolute_activity_baseline": "0e67f995b802a93ea484f948fd766c251e5549999fa64ae02a9b4e817db686e5",
+      "engine:v2_activation": "c33d073d508b87331ebfadae5a31ffe014e13b3a4be3e5310e6162503d421814",
+      "engine:v2_momentum_quality": "09a90ca971e62fcaf95c249259cfaf8cc7690671bd437869acf23b0a146d7a51"
+    },
+    "random_liquid_pool": 1857,
+    "random_n": 20,
+    "random_seed": 1026567721,
+    "top_n": 20,
+    "universe_symbols": 5357
+  },
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "finished_utc": "2026-12-08T14:31:29.166878+00:00",
+  "flags": [
+    "WAITED_16S_FOR_SIP_DELAY"
+  ],
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "job": "snapshot",
+  "limit": null,
+  "mode": "live",
+  "orders_supported": false,
+  "research_only": true,
+  "run_id": "48082153656-1-143043",
+  "started_utc": "2026-12-08T14:30:43.447474+00:00",
+  "status": "ok"
+}
