@@ -1,0 +1,105 @@
+{
+  "close_et": "2026-12-08T16:00:00-05:00",
+  "decisions": [
+    "open",
+    "open+15",
+    "open+30",
+    "snap-0700",
+    "snap-0800",
+    "snap-0900",
+    "snap-0915"
+  ],
+  "early_close": false,
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "limit": null,
+  "logged_symbols": 312,
+  "mode": "live",
+  "orders_supported": false,
+  "research_only": true,
+  "run_id": "48165900156-1-213046",
+  "universe_median_control": {
+    "open": {
+      "mae": {
+        "mean": -0.036916661411512855,
+        "median": -0.021739130434782483,
+        "n": 5225
+      },
+      "mfe": {
+        "mean": 0.027621750692605015,
+        "median": 0.01109950378688973,
+        "n": 5225
+      },
+      "ret_30m": {
+        "mean": -0.006948428933440533,
+        "median": -0.005405405405405461,
+        "n": 4909
+      },
+      "ret_60m": {
+        "mean": -0.007446660665137132,
+        "median": -0.005552629815695709,
+        "n": 5006
+      },
+      "ret_close": {
+        "mean": -0.008824215223707028,
+        "median": -0.004682199231782924,
+        "n": 5225
+      }
+    },
+    "open+15": {
+      "mae": {
+        "mean": -0.02915235103482126,
+        "median": -0.015470792220353413,
+        "n": 5208
+      },
+      "mfe": {
+        "mean": 0.027056522444465027,
+        "median": 0.012200719384346748,
+        "n": 5208
+      },
+      "ret_30m": {
+        "mean": -0.0013404908944145322,
+        "median": -0.0007125607396400446,
+        "n": 4752
+      },
+      "ret_60m": {
+        "mean": -0.0033102977494887074,
+        "median": -0.0022855001220993265,
+        "n": 4914
+      },
+      "ret_close": {
+        "mean": -0.003161360657479181,
+        "median": 0.0,
+        "n": 5208
+      }
+    },
+    "open+30": {
+      "mae": {
+        "mean": -0.026743982057068634,
+        "median": -0.012910166756320507,
+        "n": 5201
+      },
+      "mfe": {
+        "mean": 0.026495731212012947,
+        "median": 0.01272663877266389,
+        "n": 5201
+      },
+      "ret_30m": {
+        "mean": -0.00012106713872874478,
+        "median": 0.0,
+        "n": 4743
+      },
+      "ret_60m": {
+        "mean": -0.0027404051638854573,
+        "median": -0.0017464953271029149,
+        "n": 4905
+      },
+      "ret_close": {
+        "mean": -0.0016191989554622398,
+        "median": 0.0,
+        "n": 5201
+      }
+    }
+  }
+}
