@@ -1,0 +1,32 @@
+{
+  "day": "2026-12-08",
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "limit": null,
+  "mode": "live",
+  "open_plus_30_mean_ret_close": {
+    "control:gap_top": -0.04486797460081477,
+    "control:random_liquid": -0.0044170421322140396,
+    "control:rel_vol_top": -0.04876760312889398,
+    "engine:v2_absolute_activity_baseline": 0.00903249832229987,
+    "engine:v2_activation": -0.06698786028179635,
+    "engine:v2_momentum_quality": 0.004554717363005314,
+    "engine:v2_opening_confirmation": -0.00017597828827186496
+  },
+  "orders_supported": false,
+  "research_only": true,
+  "rows": 44,
+  "run_id": "48168727492-1-214550",
+  "run_logs": [
+    "outcomes-na-48165900156-1-213046.json",
+    "rank-0930-48085148376-1-144546.json",
+    "rank-0945-48088144886-1-150054.json",
+    "rank-1000-48091245103-1-151547.json",
+    "snapshot-0700-48057721849-1-121545.json",
+    "snapshot-0800-48068129984-1-131544.json",
+    "snapshot-0900-48079220505-1-141546.json",
+    "snapshot-0915-48082153656-1-143043.json",
+    "universe-na-48024940414-1-090051.json"
+  ]
+}
