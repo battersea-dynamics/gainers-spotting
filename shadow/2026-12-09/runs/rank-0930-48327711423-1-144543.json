@@ -1,0 +1,59 @@
+{
+  "api": [
+    {
+      "batches": 27,
+      "dataset": "pm-open",
+      "end_utc": "2026-12-09T14:30:00Z",
+      "pages": 27,
+      "rejected_symbols": [],
+      "split_batches": 0,
+      "start_utc": "2026-12-09T09:00:00Z",
+      "symbols_requested": 5355,
+      "symbols_with_bars": 4780,
+      "timeframe": "5Min",
+      "total_bars": 33528
+    }
+  ],
+  "cutoff": "09:30",
+  "day": "2026-12-09",
+  "details": {
+    "bar_policy": "5-minute SIP bars with bar_start + 5m <= cutoff",
+    "bar_request_end_utc": "2026-12-09T14:30:00+00:00",
+    "computed_at_utc": "2026-12-09T14:46:39.587121+00:00",
+    "cutoff_et": "2026-12-09T09:30:00-05:00",
+    "decision": "open",
+    "eligible_ranked": 2844,
+    "feature_rows_primary_active": 2844,
+    "fetch_seconds": 9.4,
+    "latency_minutes_after_cutoff": 16.7,
+    "liquid_rule": "primary stock, dormancy_median_daily_dollar_volume_20 >= 1000000, has a price before cutoff",
+    "list_sha256": {
+      "control:gap_top": "991f5e6014cf024724b1bf9ead2b12f5af11e501dfa2134e9158d2d282e887fe",
+      "control:random_liquid": "e471a5a71c1eee20cd0fe08da81c0ac863913f305d5dc0bc5fb923ee90605f5f",
+      "control:rel_vol_top": "77a98e77956c6cd00a1c2c75624bdb8528604791b2fd70ffa193f4b543cf7570",
+      "engine:v2_absolute_activity_baseline": "129143eccac748e2aa316a29bbb9d69822ae33ff52cd27a39ba97a3ec0292f21",
+      "engine:v2_activation": "7d82b09ca21bfc385b20573f33e99431f366b5f3a7c18c208a3c56b1a7372712",
+      "engine:v2_momentum_quality": "d0eeb72782cc60afe50a8885b0eb56acfbe35a0a95648f976543b8fc46bf8e3c"
+    },
+    "random_liquid_pool": 2000,
+    "random_n": 20,
+    "random_seed": 3437033596,
+    "top_n": 20,
+    "universe_symbols": 5355
+  },
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "finished_utc": "2026-12-09T14:46:39.591548+00:00",
+  "flags": [
+    "WAITED_16S_FOR_SIP_DELAY"
+  ],
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "job": "rank",
+  "limit": null,
+  "mode": "live",
+  "orders_supported": false,
+  "research_only": true,
+  "run_id": "48327711423-1-144543",
+  "started_utc": "2026-12-09T14:45:43.791335+00:00",
+  "status": "ok"
+}
