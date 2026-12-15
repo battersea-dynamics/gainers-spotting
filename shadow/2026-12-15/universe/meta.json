@@ -1,0 +1,25 @@
+{
+  "asset_count": 13209,
+  "instrument_type_counts": {
+    "adr_ads": 281,
+    "common_shares": 250,
+    "common_stock": 3934,
+    "debt": 151,
+    "ordinary_shares": 887,
+    "pooled_product": 6151,
+    "preferred": 439,
+    "right": 116,
+    "unit": 284,
+    "unknown": 318,
+    "warrant": 398
+  },
+  "master_record_count": 13310,
+  "master_source_sha256": "52fda59c1b96f62dbafae38a6a5dd47e16de627cb5d30d77b5160d655c152883",
+  "possible_spac_common": 216,
+  "previous_session_calendar": "2026-12-14",
+  "previous_session_match": true,
+  "previous_session_observed": "2026-12-14",
+  "primary_stock_symbols": 5352,
+  "survivorship_note": null,
+  "universe_content_sha256": "cb50c6f17d929f177d229e3a54507c478b45a6746a846ecb6304ca1e70c07624"
+}
