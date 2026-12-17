@@ -1,0 +1,42 @@
+{
+  "api": [],
+  "cutoff": null,
+  "day": "2026-12-17",
+  "details": {
+    "day": "2026-12-17",
+    "open_plus_30_mean_ret_close": {
+      "control:gap_top": 0.05760519842794256,
+      "control:random_liquid": 0.026087361664615116,
+      "control:rel_vol_top": -0.0018470149939556278,
+      "engine:v2_absolute_activity_baseline": 0.013657981566512812,
+      "engine:v2_activation": 0.01913217598411316,
+      "engine:v2_momentum_quality": -0.002083327861675924,
+      "engine:v2_opening_confirmation": 0.01975726993363589
+    },
+    "rows": 44,
+    "run_logs": [
+      "outcomes-na-50162220916-1-213040.json",
+      "rank-0930-50079465893-1-144546.json",
+      "rank-0945-50082570730-1-150046.json",
+      "rank-1000-50085839927-1-151539.json",
+      "snapshot-0700-50050491813-1-121540.json",
+      "snapshot-0800-50061491967-1-131549.json",
+      "snapshot-0900-50073206516-1-141550.json",
+      "snapshot-0915-50076305107-1-143051.json",
+      "universe-na-50015750983-1-090043.json"
+    ]
+  },
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "finished_utc": "2026-12-17T21:45:48.586226+00:00",
+  "flags": [],
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "job": "summary",
+  "limit": null,
+  "mode": "live",
+  "orders_supported": false,
+  "research_only": true,
+  "run_id": "50165083804-1-214548",
+  "started_utc": "2026-12-17T21:45:48.540102+00:00",
+  "status": "ok"
+}
