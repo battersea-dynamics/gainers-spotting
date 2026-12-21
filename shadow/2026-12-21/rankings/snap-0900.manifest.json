@@ -1,0 +1,33 @@
+{
+  "bar_policy": "5-minute SIP bars with bar_start + 5m <= cutoff",
+  "bar_request_end_utc": "2026-12-21T14:00:00+00:00",
+  "computed_at_utc": "2026-12-21T14:16:25.236791+00:00",
+  "cutoff_et": "2026-12-21T09:00:00-05:00",
+  "decision": "snap-0900",
+  "eligible_ranked": 2930,
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feature_rows_primary_active": 2930,
+  "feed": "sip",
+  "fetch_seconds": 9.6,
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "latency_minutes_after_cutoff": 16.4,
+  "limit": null,
+  "liquid_rule": "primary stock, dormancy_median_daily_dollar_volume_20 >= 1000000, has a price before cutoff",
+  "list_sha256": {
+    "control:gap_top": "80ac1c1b4935f3804551da8b129c07cbf4a26b0d7a2d26890cb3564f4a279869",
+    "control:random_liquid": "7774ea5ddf686724d744b42855f3b1561b609c5baa2819116b8f04134807215a",
+    "control:rel_vol_top": "ce6c1aad4b01f6b1c316e362572103792cc61d54fe67142ad40a85d957364008",
+    "engine:v2_absolute_activity_baseline": "d2eebe2949312a0d4358e50598e80522f77ac173607a90b1d3c9777b298ae8dc",
+    "engine:v2_activation": "efe37775a945f1f13be70007634dd9b4cc4db9802c1b9e0eaa6891a78444d672",
+    "engine:v2_momentum_quality": "0c0b89a10d9d3917a5bc127aef56df8a91414faa2b330eeceff9ffbf223b146e"
+  },
+  "mode": "live",
+  "orders_supported": false,
+  "random_liquid_pool": 2046,
+  "random_n": 20,
+  "random_seed": 186685530,
+  "research_only": true,
+  "run_id": "50819814629-1-141546",
+  "top_n": 20,
+  "universe_symbols": 5347
+}
