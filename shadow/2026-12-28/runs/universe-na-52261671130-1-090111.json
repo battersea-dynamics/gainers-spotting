@@ -1,0 +1,70 @@
+{
+  "api": [
+    {
+      "batches": 27,
+      "dataset": "daily",
+      "end_utc": "2026-12-28T05:00:00Z",
+      "pages": 27,
+      "rejected_symbols": [],
+      "split_batches": 0,
+      "start_utc": "2026-10-29T04:00:00Z",
+      "symbols_requested": 5341,
+      "symbols_with_bars": 5336,
+      "timeframe": "1Day",
+      "total_bars": 212918
+    },
+    {
+      "batches": 27,
+      "dataset": "after-hours",
+      "end_utc": "2026-12-25T01:00:00Z",
+      "pages": 27,
+      "rejected_symbols": [],
+      "split_batches": 0,
+      "start_utc": "2026-12-24T21:00:00Z",
+      "symbols_requested": 5341,
+      "symbols_with_bars": 1078,
+      "timeframe": "5Min",
+      "total_bars": 3674
+    }
+  ],
+  "cutoff": null,
+  "day": "2026-12-28",
+  "details": {
+    "asset_count": 13188,
+    "instrument_type_counts": {
+      "adr_ads": 279,
+      "common_shares": 249,
+      "common_stock": 3928,
+      "debt": 151,
+      "ordinary_shares": 885,
+      "pooled_product": 6164,
+      "preferred": 438,
+      "right": 116,
+      "unit": 285,
+      "unknown": 298,
+      "warrant": 395
+    },
+    "master_record_count": 13299,
+    "master_source_sha256": "14eadba52574045ae66f3a366f43805621b09fcabb69e2db40a13f33582b9201",
+    "possible_spac_common": 215,
+    "previous_session_calendar": "2026-12-24",
+    "previous_session_match": true,
+    "previous_session_observed": "2026-12-24",
+    "primary_stock_symbols": 5341,
+    "survivorship_note": null,
+    "universe_content_sha256": "f897c31f2e14c26bc01b809367212506ebf66c13430b6e677609db135f4a47ce"
+  },
+  "engine_version": "shadow-live-v1|engine-v2-phase1-v1|stock-only-separate-profiles-v1|broad-five-minute-features-v1|whole-market-five-minute-outcomes-v1|nasdaq-trader-stock-master-v1|explicit-security-description-v1|broad-us-equity-v1|controls:shadow-controls-v1",
+  "feed": "sip",
+  "finished_utc": "2026-12-28T09:01:55.975017+00:00",
+  "flags": [],
+  "git_sha": "8cd9d3eafc20af8864d944019d79b686e41ede95",
+  "job": "universe",
+  "limit": null,
+  "mode": "live",
+  "orders_supported": false,
+  "research_only": true,
+  "run_id": "52261671130-1-090111",
+  "started_utc": "2026-12-28T09:01:11.523632+00:00",
+  "status": "ok"
+}
